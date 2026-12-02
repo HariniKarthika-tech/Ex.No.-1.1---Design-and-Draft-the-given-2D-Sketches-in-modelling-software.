@@ -1,5 +1,6 @@
 # Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
-
+## DATE:28.11.26
+##NAME: HARINI KARTHIKA N S
 ## AIM
 
 To sketch the given drawing with dimensions using fusion 360 tool.
@@ -42,6 +43,8 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
+<img width="1600" height="794" alt="WhatsApp Image 2026-12-02 at 10 26 03 PM" src="https://github.com/user-attachments/assets/eca8410c-7bc5-4723-9f15-1dc818a853ae" />
+[EX 1.1. (1).pdf](https://github.com/user-attachments/files/35754855/EX.1.1.1.pdf)
 
 
 ## RESULT
